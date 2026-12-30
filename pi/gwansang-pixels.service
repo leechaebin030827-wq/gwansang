@@ -1,0 +1,18 @@
+[Unit]
+Description=Gwansang Post GPIO18 LED driver
+After=multi-user.target
+
+[Service]
+Type=simple
+RuntimeDirectory=gwansang
+ExecStart=/opt/gwansang-pixels/env/bin/python -I /opt/gwansang-pixels/pixels.py
+Restart=on-failure
+RestartSec=4
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+RestrictAddressFamilies=AF_UNIX
+
+[Install]
+WantedBy=graphical.target
