@@ -20,6 +20,12 @@ npm start
 - **예시 사진으로 체험하기** — 포함된 우주인 사진으로 전체 과정을 체험합니다.
 - **운세 부적 저장하기** — 사진 없이 오리 도사와 풀이가 담긴 900×1200 PNG를 다운로드합니다.
 
+## Vercel 배포
+
+[관상탐지기 열기](https://gwansang-brown.vercel.app/)
+
+Vercel에서 저장소 최상위 폴더를 Root Directory로 두세요. [vercel.json](../vercel.json)이 웹 패키지만 설치하고 빌드한 뒤 `web/dist`를 배포합니다.
+
 ## 정적 호스팅
 
 ```sh
