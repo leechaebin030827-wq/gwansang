@@ -1,0 +1,20 @@
+{
+  "name": "gwansang-web",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node test.js",
+    "build": "node build.js",
+    "start": "node build.js && python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "onnxruntime-web": "^1.22.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  },
+  "private": true
+}
